@@ -71,15 +71,17 @@ To confirm the testbench detects bugs, the slave was broken on purpose and the t
 
 ### Waveforms
 
-TODO(replace with your own screenshots; see the list in the checklist)
-
 | Data before address                         | Late BREADY                                     |
 | ------------------------------------------- | ----------------------------------------------- |
-| ![data first](docs/waveform_data_first.png) | ![backpressure](docs/waveform_backpressure.png) |
+| ![data first]<img width="1366" height="768" alt="waveform_data_first" src="https://github.com/user-attachments/assets/026f073d-ef97-4208-ae2d-44765cff347c" />
+) | ![backpressure](<img width="1366" height="768" alt="waveform_backpressure" src="https://github.com/user-attachments/assets/4260d9f2-0bf9-4e5c-95db-8e5ca16278ab" />
+) |
 
 | Byte strobes                          | Read                            |
 | ------------------------------------- | ------------------------------- |
-| ![strobes](docs/waveform_strobes.png) | ![read](docs/waveform_read.png) |
+| ![strobes](<img width="1366" height="768" alt="waveform_strobes" src="https://github.com/user-attachments/assets/63bada2f-7992-405c-90fd-e77fa49e23a0" />
+) | ![read](<img width="1087" height="150" alt="waveform_read" src="https://github.com/user-attachments/assets/4cf400c1-7aba-4ee3-ad9f-0c8953775af3" />
+) |
 
 Simulation console: `docs/sim_pass.png`
 
